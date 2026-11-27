@@ -109,7 +109,7 @@ Rust · WebAssembly · Leptos · Axum · PostgreSQL (Docker) · Arch Linux
   - **Bitti sayılır:** `cargo leptos watch` çalışıyor, tarayıcıda (genelde `http://127.0.0.1:3000`) şablonun sayaç sayfası açılıyor.
   - **Claude için:** Şablonun ürettiği `Cargo.toml`'daki `ssr` / `hydrate` özelliklerini (features) Oğuzhan'a açıkla: hangi kod nerede derleniyor?
 
-- [ ] **Adım 1.6 — Git**
+- [x] **Adım 1.6 — Git**
   - **Ne:** `git init`, `.gitignore`'a `target/`, `.env`, `node_modules/` ekle; ilk commit. GitHub'da **özel** depo aç ve gönder.
   - **Bitti sayılır:** İlk commit GitHub'da görünüyor; `.env` depoda **yok**.
 
